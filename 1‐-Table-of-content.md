@@ -1,8 +1,8 @@
-# Heading 1
+# Functional documentation 
 
 [Functional documentation: ](mailto: https://github.com/AmjadAmri/Technical-writing-2/wiki/2%E2%80%90-Functional-Documentation#what-is-a-calculator-)
 
-## Heading 2
+##Task oriented documentation 2
 
 ## Heading 3
 
