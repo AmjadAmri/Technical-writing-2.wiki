@@ -7,6 +7,8 @@ A calculator is a device that performs arithmetic on numbers. Basic calculators 
 The Source: [operations](https://www.techtarget.com/whatis/definition/operation) 
 
 
+## Key layout :
+The following keys are common to most pocket calculators. While the arrangement of the digits is standard, the positions of other keys vary from model to model; the illustration is an example.
 
 | MC | MR | M− | M+ |
 | ------------- | ------------- | ------------- |------------- |
