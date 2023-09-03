@@ -1,3 +1,39 @@
+
+# What is a calculator ?
+
+## The main idea : 
+A calculator is a device that performs arithmetic on numbers. Basic calculators can do only addition, subtraction, multiplication and division mathematical calculations.However, more sophisticated calculators can handle square roots, logarithms, trigonometric functions and hyperbolic functions. Internally, some calculators perform all these functions by repeated addition processes.
+
+The Source: [operations](https://www.techtarget.com/whatis/definition/operation) 
+
+
+
+| MC | MR | M− | M+ |
+| ------------- | ------------- | ------------- |------------- |
+| C | ± | % | √ |
+| 7 | 8 | 9 | ÷ |
+| 4 | 5 | 6 | × |
+| 1 | 2 | 3 | − |
+| 0 | . | = | + |
+
+| MC OR CM |Memory Clear|
+| ------------- | ------------- |
+| MR, RM, or MRC |Memory Recall|
+| M− |Memory Subtraction|
+| M+ |Memory Addition|
+|C or AC |All Clear|
+| CE |Clear (last) Entry; sometimes called CE/C: a first press clears the last entry (CE), a second press clears all (C)|
+| ± or CHS |Toggle positive/negative number aka CHange Sign|
+| % | Percent |
+| ÷ | Division |
+| × | Mulitiplication |
+| − | Subtraction |
+| + | Addition |
+| ÷ | Division |
+| . | Decimal point |
+| √ | Square root |
+| = | Result |
+
 <div align="left">
  <a href="https://www.youtube.com/watch?v= https://youtu.be/WzePMBCHMhA?si=1WZKCjKDYQXd07Mt"> 
 <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" 
