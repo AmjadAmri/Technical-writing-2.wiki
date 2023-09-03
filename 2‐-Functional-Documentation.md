@@ -1,4 +1,4 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fm7et.com%2Fuse-a-calculator%2F&psig=AOvVaw387sanfrqK5f3U0ISzGVb7&ust=1693819395053000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCNDomY2PjoEDFQAAAAAdAAAAABAG)
+
 # What is a calculator ?
 
 ## The main idea : 
@@ -23,4 +23,3 @@ The following keys are common to most pocket calculators. While the arrangement 
 | 1 | 2 | 3 | − |
 | 0 | . | = | + |
 
-![image](2D75C9DE-1C6F-42AD-BC7E-CF027B68B2D4.jpeg)
