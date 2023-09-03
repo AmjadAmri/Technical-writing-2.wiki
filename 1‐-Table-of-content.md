@@ -1,6 +1,6 @@
 # Heading 1
 
-[link to contact: ](mailto:amjad2022cs@gmail.com)
+[Functional documentation: ](mailto: https://github.com/AmjadAmri/Technical-writing-2/wiki/2%E2%80%90-Functional-Documentation#what-is-a-calculator-)
 
 ## Heading 2
 
