@@ -24,4 +24,4 @@ The following keys are common to most pocket calculators. While the arrangement 
 | 0 | . | = | + |
 
 
-![image](https://github.com/AmjadAmri/Technical-writing-2/blob/main/four-function-calculator.jpg)
+
