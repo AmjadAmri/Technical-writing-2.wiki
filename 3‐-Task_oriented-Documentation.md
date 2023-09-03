@@ -35,11 +35,13 @@ The following keys are common to most pocket calculators. While the arrangement 
 | . | Decimal point |
 | √ | Square root |
 | = | Result |
+| . | Decimal point |
+| √ | Square root |
+| = | Result |
+
 
 <div align="left">
- <a href="https://www.youtube.com/watch?v= https://youtu.be/WzePMBCHMhA?si=ouXtcblqGjk_W_uS"> 
-<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-style="width:100%;">
+ <a href="https://www.youtube.com/watch?v=. https://youtu.be/WzePMBCHMhA?si=ouXtcblqGjk_W_u">
+ <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
 
-</a> 
-</div>
+</a> </div>
