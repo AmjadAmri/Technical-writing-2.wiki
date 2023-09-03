@@ -23,5 +23,6 @@ The following keys are common to most pocket calculators. While the arrangement 
 | 1 | 2 | 3 | − |
 | 0 | . | = | + |
 
+---------------------------------------------------------------------------------------
 
 ![](https://github.com/AmjadAmri/Technical-writing-2/blob/main/3049A1D7-7BF9-4E52-BDDA-FBB4B7BFFDDF.jpeg)
