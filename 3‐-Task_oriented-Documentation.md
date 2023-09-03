@@ -27,16 +27,12 @@ The following keys are common to most pocket calculators. While the arrangement 
 | CE |Clear (last) Entry; sometimes called CE/C: a first press clears the last entry (CE), a second press clears all (C)|
 | ± or CHS |Toggle positive/negative number aka CHange Sign|
 | % | Percent |
-| ÷ | Division |
-| × | Mulitiplication |
-| − | Subtraction |
-| + | Addition |
-| ÷ | Division |
+| ÷ | The division is usually denoted by ‘÷‘ and is the inverse of multiplication. It constitutes two terms dividend and divisor, where the dividend is divided by the divisor to give a single term value. When the dividend is greater than the divisor, the result obtained is greater than 1, or else it would be less than 1. |
+| × | Multiplication is known as repeated addition. It is denoted by ‘×’ or ‘*’. It also combines with two or more values to result in a single value. The multiplication process involves multiplicand, multiplier. The result of the multiplication of multiplicand and the multiplier is called the product |
+| − | The subtraction operation gives the difference between two numbers. Subtraction is denoted by ‘-‘ sign. It is almost similar to addition but is the conjugate of the second term. It is the inverse process of addition. The addition of the term with the negative term is known as subtraction. This process is mostly used to find how many are left when some things are taken away|
+| + | Addition he addition is a mathematical process of adding things together. The addition process is denoted by ‘+’ sign. It involves combining two or more numbers into a single term. In addition process, the order does not matter. It means that the addition process is commutative. It can involve any type of number whether it be a real or complex number, fraction, or decimal|
 | . | Decimal point |
-| √ | Square root |
-| = | Result |
-| . | Decimal point |
-| √ | Square root |
+| √ | square root of a number is a value, which on multiplication by itself, gives the original number. The square root is an inverse method of squaring a number.|
 | = | Result |
 
 ## Video:
