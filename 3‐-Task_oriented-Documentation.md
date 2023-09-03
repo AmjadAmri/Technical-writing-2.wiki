@@ -17,7 +17,7 @@ The following keys are common to most pocket calculators. While the arrangement 
 | 4 | 5 | 6 | × |
 | 1 | 2 | 3 | − |
 | 0 | . | = | + |
-
+---------------------------------------------------------
 | MC OR CM |Memory Clear|
 | ------------- | ------------- |
 | MR, RM, or MRC |Memory Recall|
