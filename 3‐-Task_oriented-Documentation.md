@@ -37,9 +37,8 @@ The following keys are common to most pocket calculators. While the arrangement 
 | = | Result |
 
 <div align="left">
- <a href="https://www.youtube.com/watch?v= https://youtu.be/WzePMBCHMhA?si= https://youtu.be/WzePMBCHMhA?si=ouXtcblqGjk_W_uS"> 
-<img src="https://img.youtube.com/vi/https://youtu.be/WzePMBCHMhA?si= https://github.com/AmjadAmri/Technical-writing-2/commit/229eeaef1f4da0c921a1adfd049a90bb15f65c27#diff-ad4f2df5ee34446bb2d93bee847a81fcd3bc4876ac3c9853623b20c0b5a6ccc2/0.jpg" 
+ <a href="https://www.youtube.com/watch?v= https://youtu.be/WzePMBCHMhA?si=ouXtcblqGjk_W_uS"> 
+<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
 style="width:300%;">
 
 </a> </div>
-
