@@ -1,3 +1,5 @@
+|First page|[Functional documentation]
+|————————————|——————————————————-|
 [s444000565@st.uqu.edu.sa](mailto:s444000565@st.uqu.edu.sa)
 # Functional documentation 
 
@@ -8,6 +10,6 @@
 
 [link: ] https://github.com/AmjadAmri/Technical-writing-2/wiki/3%E2%80%90-Task_oriented-Documentation#what-is-a-calculator-)
 
-## Heading 3
+
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-AssistanceDeveloper/blob/master/rufous-5111260_640.jpg)
