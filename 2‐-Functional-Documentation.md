@@ -21,21 +21,3 @@ The following keys are common to most pocket calculators. While the arrangement 
 | 4 | 5 | 6 | × |
 | 1 | 2 | 3 | − |
 | 0 | . | = | + |
-
-| MC OR CM |Memory Clear|
-| ------------- | ------------- |
-| MR, RM, or MRC |Memory Recall|
-| M− |Memory Subtraction|
-| M+ |Memory Addition|
-|C or AC |All Clear|
-| CE |Clear (last) Entry; sometimes called CE/C: a first press clears the last entry (CE), a second press clears all (C)|
-| ± or CHS |Toggle positive/negative number aka CHange Sign|
-| % | Percent |
-| ÷ | Division |
-| × | Mulitiplication |
-| − | Subtraction |
-| + | Addition |
-| ÷ | Division |
-| . | Decimal point |
-| √ | Square root |
-| = | Result |
