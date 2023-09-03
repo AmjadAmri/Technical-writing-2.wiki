@@ -1,5 +1,6 @@
 # Heading 1
 
+[link text](mailto:amjad2022cs@gmail.com)
 
 ## Heading 2
 
