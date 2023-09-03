@@ -26,7 +26,7 @@ The following keys are common to most pocket calculators. While the arrangement 
 |C or AC |All Clear|
 | CE |Clear (last) Entry; sometimes called CE/C: a first press clears the last entry (CE), a second press clears all (C)|
 | ± or CHS |Toggle positive/negative number aka CHange Sign|
-| % | Percent |
+| % | Percent it tells you a ratio "out of 100"|
 | ÷ | The division is usually denoted by ‘÷‘ and is the inverse of multiplication. It constitutes two terms dividend and divisor, where the dividend is divided by the divisor to give a single term value. When the dividend is greater than the divisor, the result obtained is greater than 1, or else it would be less than 1. |
 | × | Multiplication is known as repeated addition. It is denoted by ‘×’ or ‘*’. It also combines with two or more values to result in a single value. The multiplication process involves multiplicand, multiplier. The result of the multiplication of multiplicand and the multiplier is called the product |
 | − | The subtraction operation gives the difference between two numbers. Subtraction is denoted by ‘-‘ sign. It is almost similar to addition but is the conjugate of the second term. It is the inverse process of addition. The addition of the term with the negative term is known as subtraction. This process is mostly used to find how many are left when some things are taken away|
